@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Relatório da Disciplina</title>
+</head>
+
+<body>
+
+<h1>Relatório da Disciplina</h1>
+
+<table border="1">
+
+<tr>
+    <th>Disciplina</th>
+    <th>Aluno</th>
+    <th>Nota 1</th>
+    <th>Nota 2</th>
+    <th>Nota 3</th>
+    <th>Nota 4</th>
+    <th>Resultado</th>
+</tr>
+
+{% for item in dados %}
+
+<tr>
+
+<td>{{ item.disciplina }}</td>
+<td>{{ item.aluno }}</td>
+<td>{{ item.nota1 }}</td>
+<td>{{ item.nota2 }}</td>
+<td>{{ item.nota3 }}</td>
+<td>{{ item.nota4 }}</td>
+<td>{{ item.resultado_final }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/alunos_html">Voltar</a>
+
+</body>
+
+</html>

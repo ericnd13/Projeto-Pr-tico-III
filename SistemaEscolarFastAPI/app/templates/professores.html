@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Professores</title>
+</head>
+
+<body>
+
+<h1>Professores</h1>
+
+<table border="1">
+
+<tr>
+    <th>ID</th>
+    <th>Nome</th>
+    <th>Cidade</th>
+    <th>Telefone</th>
+</tr>
+
+{% for professor in professores %}
+
+<tr>
+
+<td>{{ professor.id_professor }}</td>
+
+<td>{{ professor.nome }}</td>
+
+<td>{{ professor.cidade }}</td>
+
+<td>{{ professor.telefone }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/alunos_html">
+Alunos
+</a>
+
+<br>
+
+<a href="/logout">
+Logout
+</a>
+
+</body>
+
+</html>
